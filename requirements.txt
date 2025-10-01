@@ -27,7 +27,7 @@ cryptography==43.0.1
     #   josepy
     #   mozilla-django-oidc
     #   pyopenssl
-django==5.1.7
+django==5.1.13
     # via
     #   -r requirements.in
     #   django-registration
@@ -57,7 +57,7 @@ pyopenssl==24.2.1
     # via josepy
 python-dateutil==2.9.0.post0
     # via -r requirements.in
-requests==2.32.3
+requests==2.32.4
     # via
     #   -r requirements.in
     #   mozilla-django-oidc
@@ -72,7 +72,7 @@ sqlparse==0.5.1
     # via django
 supervisor==4.2.5
     # via -r requirements.in
-urllib3==2.2.3
+urllib3==2.5.0
     # via
     #   requests
     #   waybackpy
